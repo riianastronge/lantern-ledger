@@ -1,0 +1,6 @@
+# Replace "example" with the deployer's g1... address (address-based
+# namespace) before deploying, and update testPkgPath in
+# lanternledger_test.gno to match. The -pkgpath flag on addpkg must
+# equal this module path.
+module = "gno.land/r/example/lanternledger"
+gno = "0.9"
